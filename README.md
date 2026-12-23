@@ -1,0 +1,42 @@
+# UP Soluções — site institucional
+
+Projeto estático desenvolvido em HTML5, CSS3 e JavaScript puro.
+
+## Arquivos
+
+- `index.html`: página institucional principal.
+- `style.css`: identidade visual, layout e responsividade.
+- `main.js`: menu mobile, header ao rolar, animações discretas e ano automático.
+- `google-sites-embed.html`: versão autocontida para tentativa de incorporação no Google Sites.
+- `assets/icons/favicon.svg`: favicon vetorial.
+
+## Executar localmente
+
+Basta abrir `index.html` em um navegador. Para uma experiência de desenvolvimento mais consistente, pode-se usar a extensão Live Server do Visual Studio Code.
+
+## Observações de conteúdo e identidade
+
+- O logotipo oficial não estava disponível como arquivo de imagem nos materiais analisados. Foi utilizado um wordmark tipográfico provisório “UP.”, sem alegar que seja a marca oficial. Substituir somente quando o arquivo oficial for fornecido.
+- A referência à cooperação técnica com a Forte Telecom está limitada ao período documentado de 2021 a 2024.
+- Não foram incluídos números de clientes, contratos, estados atendidos, certificações, depoimentos ou resultados não confirmados.
+- Não foram incluídos serviços de construção civil da HFG no portfólio da UP.
+- Marcas de parceiros não foram exibidas, evitando uso de logotipos sem autorização.
+- Não há formulário fictício: os CTAs de contato abrem o aplicativo de e-mail do visitante.
+- Confirmar os dados de contato e endereço antes de tornar a página pública.
+- Fontes externas do Google Fonts são carregadas por CDN; o restante da página não depende de bibliotecas externas.
+
+## Estrutura
+
+```text
+/
+  index.html
+  style.css
+  main.js
+  google-sites-embed.html
+  README.md
+  assets/
+    icons/
+      favicon.svg
+    images/
+    logos/
+```
