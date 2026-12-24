@@ -8,7 +8,7 @@ Projeto estático desenvolvido em HTML5, CSS3 e JavaScript puro.
 - `style.css`: identidade visual, layout e responsividade.
 - `main.js`: menu mobile, header ao rolar, animações discretas e ano automático.
 - `google-sites-embed.html`: versão autocontida para tentativa de incorporação no Google Sites.
-- `assets/icons/favicon.svg`: favicon vetorial.
+- `assets/icons/favicon.png`: favicon vetorial.
 
 ## Executar localmente
 
@@ -16,10 +16,10 @@ Basta abrir `index.html` em um navegador. Para uma experiência de desenvolvimen
 
 ## Observações de conteúdo e identidade
 
-- A marca no topo é um texto na fonte substituta e no azul da logo, sem usar o arquivo de imagem.
+- Logo: `assets/logos/up-logo.png`, ampliada a partir da imagem contida no material da empresa.
 - A referência à cooperação técnica com a Forte Telecom está limitada ao período documentado de 2021 a 2024.
 - Órgãos citados seguem o documento "Contratos, Projetos e Contexto Institucional" (23/12/2026).
-- Fonte: Arimo como substituta da fonte da logo; ver instruções no topo de `style.css`.
+- Fonte: Jost como substituta da fonte da logo; ver instruções no topo de `style.css`.
 - Não foram incluídos números de clientes, contratos, estados atendidos, certificações, depoimentos ou resultados não confirmados.
 - A HFG Soluções é citada apenas como parceira; suas obras não fazem parte do portfólio da UP.
 - Marcas de parceiros não foram exibidas, evitando uso de logotipos sem autorização.
@@ -38,7 +38,7 @@ Basta abrir `index.html` em um navegador. Para uma experiência de desenvolvimen
   README.md
   assets/
     icons/
-      favicon.svg
+      favicon.png
     images/
     logos/
 ```
