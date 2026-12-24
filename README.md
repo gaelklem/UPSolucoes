@@ -16,10 +16,12 @@ Basta abrir `index.html` em um navegador. Para uma experiência de desenvolvimen
 
 ## Observações de conteúdo e identidade
 
-- O logotipo oficial não estava disponível como arquivo de imagem nos materiais analisados. Foi utilizado um wordmark tipográfico provisório “UP.”, sem alegar que seja a marca oficial. Substituir somente quando o arquivo oficial for fornecido.
+- A marca no topo é um texto na fonte substituta e no azul da logo, sem usar o arquivo de imagem.
 - A referência à cooperação técnica com a Forte Telecom está limitada ao período documentado de 2021 a 2024.
+- Órgãos citados seguem o documento "Contratos, Projetos e Contexto Institucional" (23/12/2026).
+- Fonte: Arimo como substituta da fonte da logo; ver instruções no topo de `style.css`.
 - Não foram incluídos números de clientes, contratos, estados atendidos, certificações, depoimentos ou resultados não confirmados.
-- Não foram incluídos serviços de construção civil da HFG no portfólio da UP.
+- A HFG Soluções é citada apenas como parceira; suas obras não fazem parte do portfólio da UP.
 - Marcas de parceiros não foram exibidas, evitando uso de logotipos sem autorização.
 - Não há formulário fictício: os CTAs de contato abrem o aplicativo de e-mail do visitante.
 - Confirmar os dados de contato e endereço antes de tornar a página pública.
